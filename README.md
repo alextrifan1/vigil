@@ -1,7 +1,7 @@
 # Vigil
 
 > [!IMPORTANT]
-> **Update, November 2026:** UBB FMI has launched an official app for practice offers: **[practica.cs.ubbcluj.ro](https://practica.cs.ubbcluj.ro/)**. It is not clear whether the old practice announcement pages that Vigil watches will keep being updated, so use the official app to find and apply for offers. Vigil keeps running as a personal project, and its archive of 500+ past offers stays online.
+> **Update, December 2026:** UBB FMI has launched an official app for practice offers: **[practica.cs.ubbcluj.ro](https://practica.cs.ubbcluj.ro/)**. With the official platform in place, **Vigil is now offline** following the shutdown of its host VM. Use the official app to find and apply for offers; the source code remains available here for reference.
 
 
 ![CI](https://github.com/alextrifan1/vigil/actions/workflows/ci.yml/badge.svg)
